@@ -47,9 +47,9 @@ En la clase **Fraction.java**, se pretende añadir un nuevo método llamado "inv
 
 ## Feature05
 
-En la clase **Fraction.java**, se pretende añadir un nuevo método llamado "suma1Numerador", el cual suma +1 al numerador.
+En la clase **Fraction.java**, se pretende añadir un nuevo método llamado "addOneToNumerator", el cual suma +1 al numerador.
 
-> De tal manera, que si tenemos por ejemplo, la fraccion F1=(1/4), el resultado de "suma1Numerador" es F1=(2/4).
+> De tal manera, que si tenemos por ejemplo, la fraccion F1=(1/4), el resultado de "addOneToNumerator" es F1=(2/4).
 
 **_Recuerda que debes generar tambien el/los metodo/s de prueba con JUnit que prueben las nuevas modificaciones._**
 
