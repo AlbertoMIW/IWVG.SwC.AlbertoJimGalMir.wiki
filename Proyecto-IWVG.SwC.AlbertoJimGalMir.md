@@ -31,12 +31,11 @@ En la clase **User.java**, se pretende añadir un nuevo método llamado "getNomb
 
 ## Feature03
 
-En la clase **DecimalCollection.java**, se pretende realizar un cambio de estructura de datos. 
-El atributo de la clase DecimalCollection.java  esta declarado como List, una clase genérica. A su vez el constructor de dicha clase construye un "ArrayList".
+En la clase **DecimalCollection.java**, se pretende añadir un nuevo método llamado "getPrimeraPosicion". El metodo solo consigue la primera posicion de la coleccion y la devuelve.
 
-Se pretende cambiar la estructura de datos empleado en el constructor para que ahora se genere una LinkedList en lugar de un ArrayList.
+> De tal manera, que si tenemos C = [44,22,11,33], el metodo nos retornara "44".
 
-**_Recuerda que debes generar tambien el/los metodo/s de prueba con JUnit que prueben las nuevas modificaciones. En este caso bastara con comprobar que todos los test ya creados se ejecutan correctamente ante la nueva estructura de datos_**
+**_Recuerda que debes generar tambien el/los metodo/s de prueba con JUnit que prueben las nuevas modificaciones._**
 
 ## Feature04
 
