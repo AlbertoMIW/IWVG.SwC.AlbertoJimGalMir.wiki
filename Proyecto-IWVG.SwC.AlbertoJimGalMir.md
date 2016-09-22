@@ -23,7 +23,7 @@ En la clase **Point.java**, se pretende añadir un nuevo método llamado "fusion
 
 ## Feature02
 
-En la clase **User.java**, se pretende añadir un nuevo método llamado "getNombreMayusculas", el cual devuelve como String el nombre de un usuario en mayusculas.
+En la clase **User.java**, se pretende añadir un nuevo método llamado "getNameUpperCase", el cual devuelve como String el nombre de un usuario en mayusculas.
 
 > De tal manera, que si tenemos por ejemplo, como nombre de usuario "Pedro", el resultado de "getNombreMayusculas" retornara "PEDRO".
 
