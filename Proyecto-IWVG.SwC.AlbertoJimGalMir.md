@@ -14,7 +14,7 @@ Las mejoras consistiran en:
 Apmliacion de las clases Point, User y DecimalCollection, y TRES ampliaciones para Fraction, una para cada programador. Cada ampliación de clase debe ir acompañada con sus ampliaciones de test.
 
 ## Importante antes de empezar
-Una vez que termines, deberás pasar los test, y si no hay errores, realizar la fusión con la rama develop. Finalmente hay que cerrar el ticket en la plataforma GitHub.
+Una vez que termines tu mejora, deberás pasar los test, y si no hay errores, realizar la fusión con la rama develop. Finalmente hay que cerrar el ticket en la plataforma GitHub.
 
 ## Feature01
 
