@@ -24,6 +24,9 @@ El nombre de la rama debe comenzar con la palabra "feature#", seguida del númer
 > Ejemplo: feature#11 o feature#02
 
 
+
+
+
 ## Feature01
 
 En la clase **Point.java**, se pretende añadir un nuevo método llamado "fusion", el cual suma las dos coordenadas del punto y retorna el resultado.
