@@ -21,7 +21,7 @@ Una vez que termines tu mejora, deberás pasar los test, y si no hay errores, re
 Para cada mejora que se realice se debe crear una rama nueva en eclipse, la cual debe partir desde la rama develop en su versión más actualizada en el repositorio remoto.
 
 El nombre de la rama debe comenzar con la palabra "feature#", seguida del número de la mejora, si este es menor a diez (10) se debe colocar un 0 antes.
-    >Ejemplo: feature#11 o feature#02
+> Ejemplo: feature#11 o feature#02
 
 
 ## Feature01
