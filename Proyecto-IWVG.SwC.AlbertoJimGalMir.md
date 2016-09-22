@@ -16,7 +16,7 @@ Apmliacion de las clases Point, User y DecimalCollection, y TRES ampliaciones pa
 ## Importante antes de empezar
 Una vez que termines tu mejora, deberás pasar los test, y si no hay errores, realizar la fusión con la rama develop. Finalmente hay que cerrar el ticket en la plataforma GitHub.
 
--Creación de Ramas:
+### Nomenclatura a seguir
 
 Para cada mejora que se realice se debe crear una rama nueva en eclipse, la cual debe partir desde la rama develop en su versión más actualizada en el repositorio remoto.
 
