@@ -16,15 +16,27 @@ Apmliacion de las clases Point, User y DecimalCollection, y TRES ampliaciones pa
 ## Importante antes de empezar
 Una vez que termines tu mejora, deberás pasar los test, y si no hay errores, realizar la fusión con la rama develop. Finalmente hay que cerrar el ticket en la plataforma GitHub.
 
-### Nomenclatura a seguir
+### Nomenclatura a seguir en las RAMAS
 
 Para cada mejora que se realice se debe crear una rama nueva en eclipse, la cual debe partir desde la rama develop en su versión más actualizada en el repositorio remoto.
 
 El nombre de la rama debe comenzar con la palabra "feature#", seguida del número de la mejora, si este es menor a diez (10) se debe colocar un 0 antes.
 > Ejemplo: feature#11 o feature#02
 
+### Como crear RAMAS
 
-
+1. Actualizar el proyecto mediante FECTH 
+2. CHECKOUT en la rama develop 
+3. MERGE con la rama "origin/develop" del repositorio remoto para partir del ultimo codigo actualizado.
+4. Creacion de uan nueva rama, Ejempo: "feature#01" y CHECKOUT en ella.
+5. Se hacen los cambios que queramos en el codigo 
+6. Comprobamos los test de JUnit con respecto a los rcambios realizados y vemos que estan todos OK.
+7. COMMIT del proyecto
+8. PUSH del proyecto
+9. CHECKOUT ahora sobre la rama develop (comprobamos que estemos en el mismo nivel que origin/develop si no hay conflictos)
+10. En la ventana, "GIT Repositories" de Eclipse, click derecho sobre la rama develop (recordamos que es la activa), y click en MERGE. 
+11. Seleccionamos la nueva rama de mejora, "feature#03" y marcamos la opcion de forzar un nuevo commit.
+12. PUSH del proyecto
 
 
 ## Feature01
